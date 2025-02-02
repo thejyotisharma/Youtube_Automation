@@ -8,6 +8,8 @@ import sys
 import traceback
 import xml.etree.ElementTree as ET
 
+import utils.transport
+import utils.session
 """
 copy kwargs from wherever they are in user project to ./assets/ dir
 kwargs can be 'chrome_logs' 'testng_report' and 'checkstyle_report'
